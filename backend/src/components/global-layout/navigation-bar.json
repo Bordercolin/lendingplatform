@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_global_layout_navigation_bars",
+  "info": {
+    "displayName": "navigationBar"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "allowedTypes": [
+        "images",
+        "files"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "navLink": {
+      "type": "component",
+      "repeatable": true,
+      "component": "global-components.navigation-link"
+    }
+  }
+}
